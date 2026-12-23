@@ -5,6 +5,8 @@
 
 *Accessibility verified: screen-reader friendly, plain-language compliant*
 
+Built as part of the [Applied AI Innovation and Research Enablement (AIRE) program](https://github.com/aire-program).
+
 Artificial intelligence is transforming every discipline—and Microsoft’s ecosystem makes it accessible to educators, researchers, and students across all fields.  
 This tutorial introduces you to Microsoft’s free and education-tier AI platforms: **Copilot**, **Azure AI Studio**, and **Fabric**. You’ll learn how these services connect, how to verify your access, and how to begin working responsibly within each environment.  
 The goal isn’t just to log in—it’s to understand how Microsoft AI tools fit together as part of a secure, ethical, and interdisciplinary foundation for applied AI learning.
@@ -88,5 +90,4 @@ The goal isn’t just to log in—it’s to understand how Microsoft AI tools fi
 - [ ] Completed Responsible AI configuration in Azure AI Studio.  
 - [ ] Recorded setup notes and reflections in `/deliverables/REFLECTION.md`.  
 
-© 2025 Ethan Watrall. Licensed under the MIT License.  
-Part of the *Applied AI Literacy in the Humanities & Social Sciences — Institutional Pilot* series.
+© 2025 Ethan Watrall. Licensed under the MIT License.
