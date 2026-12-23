@@ -1,0 +1,21 @@
+# How this appears on Learn, the Wunderkammer Labs learning library. Change it here, not in Learn.
+title: Getting Started with Microsoft AI
+description: Check your access to Copilot, Microsoft Foundry and Fabric, and see how the three fit together. A
+  useful first step before any tutorial here that uses Microsoft’s AI tools.
+topics:
+  - ai-practice
+tools:
+  - Microsoft Copilot
+  - Microsoft Foundry
+  - Microsoft Fabric
+difficulty: Beginner
+duration: About 45 minutes
+needs: A work or school Microsoft account with access to Microsoft 365 and Fabric or its free trial. An Azure
+  subscription is needed for Microsoft Foundry, and using a model may cost money.
+license:
+  name: MIT
+  path: LICENSE
+attachments:
+  - path: deliverables/REFLECTION.md
+    page: README.md
+    label: Reflection template
