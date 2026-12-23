@@ -13,7 +13,7 @@ The goal isn’t just to log in—it’s to understand how Microsoft AI tools fi
 - Verify and configure access to Microsoft Copilot, Azure AI Studio, and Fabric.  
 - Understand how these platforms connect to create a unified AI learning ecosystem.  
 - Practice responsible onboarding by applying security, privacy, and ethical-use guidelines.  
-- Complete your first system validation and record reflections in `/deliverables/REFLECTION.md`.  
+- Complete your first system validation and record reflections in [`/deliverables/REFLECTION.md`](deliverables/REFLECTION.md).  
 
 ## Tools You’ll Use
 - **Microsoft Copilot for Microsoft 365** – access and personalize AI-assisted writing and research.  
@@ -83,10 +83,10 @@ The goal isn’t just to log in—it’s to understand how Microsoft AI tools fi
 - **Data connection errors?** Re-authenticate Fabric permissions within Azure AI Studio.  
 
 ## Deliverable Checklist
-- [x] Verified Copilot access in Microsoft 365.  
-- [x] Confirmed Azure AI Studio and Fabric workspace setup.  
-- [x] Completed Responsible AI configuration in Azure AI Studio.  
-- [x] Recorded setup notes and reflections in `/deliverables/REFLECTION.md`.  
+- [ ] Verified Copilot access in Microsoft 365.  
+- [ ] Confirmed Azure AI Studio and Fabric workspace setup.  
+- [ ] Completed Responsible AI configuration in Azure AI Studio.  
+- [ ] Recorded setup notes and reflections in `/deliverables/REFLECTION.md`.  
 
 © 2025 Ethan Watrall. Licensed under the MIT License.  
 Part of the *Applied AI Literacy in the Humanities & Social Sciences — Institutional Pilot* series.
